@@ -11,6 +11,7 @@
 
 ## About the project
 3D web app for the Urban Design team at NYC Department of City Planning. This tool is meant to communicate NYC Department of City Planning's [City of Yes](https://www.nyc.gov/site/planning/plans/city-of-yes/city-of-yes-overview.page) initiative.
+Project Demo: https://cif-ud-project.vercel.app/  
 <br />
 <br />
 **Disclaimer**:
