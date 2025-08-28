@@ -1,0 +1,25 @@
+body 
+{
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden; 
+}
+
+.axiom-container
+{
+    position: fixed;
+    top: 90px;
+    left: 10px;
+    background-color: white;
+    /* background-color: white;
+    border-radius: 8px;
+    border: 0px solid #000000;  */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden; /* Add this */
+    padding: 0;
+}
+
