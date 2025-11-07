@@ -10,13 +10,13 @@
 </p>
 
 ## About the project
-3D web app for the Urban Design team at NYC Department of City Planning. This tool is meant to communicate NYC Department of City Planning's [City of Yes](https://www.nyc.gov/site/planning/plans/city-of-yes/city-of-yes-overview.page) initiative.
+3D web app for the Urban Design team at NYC Department of City Planning to communicate NYC Department of City Planning's [City of Yes](https://www.nyc.gov/site/planning/plans/city-of-yes/city-of-yes-overview.page) initiative.
 Project Demo: https://cif-ud-project.vercel.app/  
 <br />
 <br />
 **Disclaimer**:
 <br />
- This project was conducted independently and is not an official part of City of Yes Housing Oppurtunity. The use of COY HO in this test was solely for demonstration purposes, and any references to it are not meant to imply official association.​
+ This project was conducted independently and is not an official part of the City of Yes Housing Opportunity text amendment. The use of COY HO in this test was solely for demonstration purposes, and any references to it are not meant to imply official association.​
 
 ### Built with
 
